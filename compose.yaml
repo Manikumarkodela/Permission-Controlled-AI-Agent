@@ -1,0 +1,11 @@
+services:
+  agent:
+    build: .
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp
+    volumes:
+      - ./data:/app/data
+    stdin_open: true
+    tty: true
